@@ -1,0 +1,686 @@
+
+   PASS  Tests\Unit\ExampleTest
+  Γ£ô that true is tΓÇª 0.03s  
+
+   PASS  Tests\Feature\ApiTest
+  Γ£ô can get list oΓÇª 0.85s  
+  Γ£ô can get list oΓÇª 0.02s  
+  Γ£ô can get list oΓÇª 0.02s  
+  Γ£ô home page retuΓÇª 0.02s  
+
+   FAIL  Tests\Feature\AuthTest
+  Γ¿» user can regisΓÇª 0.05s  
+  Γ£ô registration fΓÇª 0.02s  
+  Γ£ô registration fΓÇª 0.02s  
+  Γ¿» user can loginΓÇª 0.04s  
+  Γ£ô login fails wiΓÇª 0.23s  
+  Γ£ô login fails wiΓÇª 0.23s  
+  Γ¿» authenticatedΓÇª  0.04s  
+  Γ£ô unauthenticateΓÇª 0.02s  
+  Γ¿» user can logouΓÇª 0.02s  
+
+   FAIL  Tests\Feature\BugReportApiTest
+  Γ¿» user can creatΓÇª 0.02s  
+  Γ¿» bug report reqΓÇª 0.02s  
+  Γ¿» user can viewΓÇª  0.02s  
+  Γ¿» user can viewΓÇª  0.02s  
+  Γ¿» user cannot viΓÇª 0.02s  
+  Γ¿» admin can viewΓÇª 0.03s  
+  Γ¿» admin can updaΓÇª 0.02s  
+  Γ¿» non-admin cannΓÇª 0.02s  
+
+   FAIL  Tests\Feature\BugReportTest
+  Γ¿» it prevents unΓÇª 0.02s  
+  Γ¿» user can viewΓÇª  0.02s  
+  Γ¿» user can creatΓÇª 0.02s  
+  Γ¿» user cannot viΓÇª 0.02s  
+  Γ¿» admin can updaΓÇª 0.02s  
+
+   FAIL  Tests\Feature\DataRequestApiTest
+  Γ¿» user can creatΓÇª 0.02s  
+  Γ¿» data request rΓÇª 0.02s  
+  Γ¿» user can viewΓÇª  0.03s  
+  Γ¿» user can viewΓÇª  0.02s  
+  Γ¿» admin can viewΓÇª 0.02s  
+  Γ¿» admin can updaΓÇª 0.02s  
+  Γ¿» admin can rejeΓÇª 0.02s  
+
+   FAIL  Tests\Feature\DataRequestTest
+  Γ¿» user can creatΓÇª 0.02s  
+  Γ¿» admin can uploΓÇª 0.04s  
+  Γ¿» user can downlΓÇª 0.02s  
+
+   PASS  Tests\Feature\ExampleTest
+  Γ£ô the applicatioΓÇª 0.02s  
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\FeaturΓÇª   
+  Expected response status code [201] but received 500.
+Failed asserting that 500 is identical to 201.
+
+The following exception occurred during the last request:
+
+BadMethodCallException: Call to undefined method App\Models\User::createToken() in C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+Stack trace:
+#0 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php(36): Illuminate\Database\Eloquent\Model::throwBadMethodCallException('createToken')
+#1 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(2540): Illuminate\Database\Eloquent\Model->forwardCallTo(Object(Illuminate\Database\Eloquent\Builder), 'createToken', Array)
+#2 C:\laragon\www\sipandik\app\Http\Controllers\Api\AuthController.php(35): Illuminate\Database\Eloquent\Model->__call('createToken', Array)
+#3 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\ControllerDispatcher.php(46): App\Http\Controllers\Api\AuthController->register(Object(Illuminate\Http\Request))
+#4 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Route.php(265): Illuminate\Routing\ControllerDispatcher->dispatch(Object(Illuminate\Routing\Route), Object(App\Http\Controllers\Api\AuthController), 'register')
+#5 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Route.php(211): Illuminate\Routing\Route->runController()
+#6 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(822): Illuminate\Routing\Route->run()
+#7 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Routing\Router->Illuminate\Routing\{closure}(Object(Illuminate\Http\Request))
+#8 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Middleware\SubstituteBindings.php(50): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#9 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Routing\Middleware\SubstituteBindings->handle(Object(Illuminate\Http\Request), Object(Closure))
+#10 C:\laragon\www\sipandik\app\Http\Middleware\ForceJsonResponse.php(18): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#11 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): App\Http\Middleware\ForceJsonResponse->handle(Object(Illuminate\Http\Request), Object(Closure))
+#12 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#13 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(821): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#14 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(800): Illuminate\Routing\Router->runRouteWithinStack(Object(Illuminate\Routing\Route), Object(Illuminate\Http\Request))
+#15 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(764): Illuminate\Routing\Router->runRoute(Object(Illuminate\Http\Request), Object(Illuminate\Routing\Route))
+#16 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(753): Illuminate\Routing\Router->dispatchToRoute(Object(Illuminate\Http\Request))
+#17 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(200): Illuminate\Routing\Router->dispatch(Object(Illuminate\Http\Request))
+#18 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Foundation\Http\Kernel->Illuminate\Foundation\Http\{closure}(Object(Illuminate\Http\Request))
+#19 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#20 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull.php(31): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle(Object(Illuminate\Http\Request), Object(Closure))
+#21 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull->handle(Object(Illuminate\Http\Request), Object(Closure))
+#22 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#23 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TrimStrings.php(51): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle(Object(Illuminate\Http\Request), Object(Closure))
+#24 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\TrimStrings->handle(Object(Illuminate\Http\Request), Object(Closure))
+#25 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePostSize.php(27): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#26 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePostSize->handle(Object(Illuminate\Http\Request), Object(Closure))
+#27 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance.php(109): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#28 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance->handle(Object(Illuminate\Http\Request), Object(Closure))
+#29 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\HandleCors.php(61): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#30 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\HandleCors->handle(Object(Illuminate\Http\Request), Object(Closure))
+#31 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\TrustProxies.php(58): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#32 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\TrustProxies->handle(Object(Illuminate\Http\Request), Object(Closure))
+#33 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks.php(22): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#34 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks->handle(Object(Illuminate\Http\Request), Object(Closure))
+#35 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePathEncoding.php(26): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#36 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePathEncoding->handle(Object(Illuminate\Http\Request), Object(Closure))
+#37 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#38 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(175): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#39 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(144): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter(Object(Illuminate\Http\Request))
+#40 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(607): Illuminate\Foundation\Http\Kernel->handle(Object(Illuminate\Http\Request))
+#41 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(573): Illuminate\Foundation\Testing\TestCase->call('POST', '/api/register', Array, Array, Array, Array, '{"name":"Test U...')
+#42 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(411): Illuminate\Foundation\Testing\TestCase->json('POST', '/api/register', Array, Array, 0)
+#43 C:\laragon\www\sipandik\tests\Feature\AuthTest.php(19): Illuminate\Foundation\Testing\TestCase->postJson('/api/register', Array)
+#44 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Factories\TestCaseMethodFactory.php(168): P\Tests\Feature\AuthTest->{closure}()
+#45 [internal function]: P\Tests\Feature\AuthTest->Pest\Factories\{closure}()
+#46 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Concerns\Testable.php(429): call_user_func_array(Object(Closure), Array)
+#47 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Support\ExceptionTrace.php(26): P\Tests\Feature\AuthTest->Pest\Concerns\{closure}()
+#48 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Concerns\Testable.php(429): Pest\Support\ExceptionTrace::ensure(Object(Closure))
+#49 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Concerns\Testable.php(331): P\Tests\Feature\AuthTest->__callClosure(Object(Closure), Array)
+#50 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Factories\TestCaseFactory.php(169) : eval()'d code(17): P\Tests\Feature\AuthTest->__runTest(Object(Closure))
+#51 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestCase.php(1326): P\Tests\Feature\AuthTest->__pest_evaluable_user_can_register_with_valid_data()
+#52 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestCase.php(519): PHPUnit\Framework\TestCase->runTest()
+#53 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestRunner\TestRunner.php(99): PHPUnit\Framework\TestCase->runBare()
+#54 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestCase.php(359): PHPUnit\Framework\TestRunner->run(Object(P\Tests\Feature\AuthTest))
+#55 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestCase->run()
+#56 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestSuite->run()
+#57 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestSuite->run()
+#58 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\TextUI\TestRunner.php(64): PHPUnit\Framework\TestSuite->run()
+#59 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\TextUI\Application.php(229): PHPUnit\TextUI\TestRunner->run(Object(PHPUnit\TextUI\Configuration\Configuration), Object(PHPUnit\Runner\ResultCache\DefaultResultCache), Object(PHPUnit\Framework\TestSuite))
+#60 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Kernel.php(103): PHPUnit\TextUI\Application->run(Array)
+#61 C:\laragon\www\sipandik\vendor\pestphp\pest\bin\pest(184): Pest\Kernel->handle(Array, Array)
+#62 C:\laragon\www\sipandik\vendor\pestphp\pest\bin\pest(192): {closure}()
+#63 {main}
+
+----------------------------------------------------------------------------------
+
+Call to undefined method App\Models\User::createToken()
+
+  at tests\Feature\AuthTest.php:26
+     22Γûò         'password' => 'password123',
+     23Γûò         'password_confirmation' => 'password123',
+     24Γûò     ]);
+     25Γûò 
+  Γ₧£  26Γûò     $response->assertStatus(201)
+     27Γûò         ->assertJsonStructure(['message', 'user', 'token']);
+     28Γûò 
+     29Γûò     $this->assertDatabaseHas('users', [
+     30Γûò         'email' => 'test@example.com',
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\FeaturΓÇª   
+  Expected response status code [200] but received 500.
+Failed asserting that 500 is identical to 200.
+
+The following exception occurred during the last request:
+
+BadMethodCallException: Call to undefined method App\Models\User::createToken() in C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+Stack trace:
+#0 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php(36): Illuminate\Database\Eloquent\Model::throwBadMethodCallException('createToken')
+#1 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(2540): Illuminate\Database\Eloquent\Model->forwardCallTo(Object(Illuminate\Database\Eloquent\Builder), 'createToken', Array)
+#2 C:\laragon\www\sipandik\app\Http\Controllers\Api\AuthController.php(58): Illuminate\Database\Eloquent\Model->__call('createToken', Array)
+#3 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\ControllerDispatcher.php(46): App\Http\Controllers\Api\AuthController->login(Object(Illuminate\Http\Request))
+#4 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Route.php(265): Illuminate\Routing\ControllerDispatcher->dispatch(Object(Illuminate\Routing\Route), Object(App\Http\Controllers\Api\AuthController), 'login')
+#5 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Route.php(211): Illuminate\Routing\Route->runController()
+#6 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(822): Illuminate\Routing\Route->run()
+#7 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Routing\Router->Illuminate\Routing\{closure}(Object(Illuminate\Http\Request))
+#8 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Middleware\SubstituteBindings.php(50): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#9 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Routing\Middleware\SubstituteBindings->handle(Object(Illuminate\Http\Request), Object(Closure))
+#10 C:\laragon\www\sipandik\app\Http\Middleware\ForceJsonResponse.php(18): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#11 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): App\Http\Middleware\ForceJsonResponse->handle(Object(Illuminate\Http\Request), Object(Closure))
+#12 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#13 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(821): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#14 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(800): Illuminate\Routing\Router->runRouteWithinStack(Object(Illuminate\Routing\Route), Object(Illuminate\Http\Request))
+#15 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(764): Illuminate\Routing\Router->runRoute(Object(Illuminate\Http\Request), Object(Illuminate\Routing\Route))
+#16 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(753): Illuminate\Routing\Router->dispatchToRoute(Object(Illuminate\Http\Request))
+#17 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(200): Illuminate\Routing\Router->dispatch(Object(Illuminate\Http\Request))
+#18 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Foundation\Http\Kernel->Illuminate\Foundation\Http\{closure}(Object(Illuminate\Http\Request))
+#19 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#20 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull.php(31): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle(Object(Illuminate\Http\Request), Object(Closure))
+#21 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull->handle(Object(Illuminate\Http\Request), Object(Closure))
+#22 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#23 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TrimStrings.php(51): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle(Object(Illuminate\Http\Request), Object(Closure))
+#24 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\TrimStrings->handle(Object(Illuminate\Http\Request), Object(Closure))
+#25 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePostSize.php(27): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#26 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePostSize->handle(Object(Illuminate\Http\Request), Object(Closure))
+#27 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance.php(109): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#28 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance->handle(Object(Illuminate\Http\Request), Object(Closure))
+#29 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\HandleCors.php(61): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#30 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\HandleCors->handle(Object(Illuminate\Http\Request), Object(Closure))
+#31 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\TrustProxies.php(58): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#32 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\TrustProxies->handle(Object(Illuminate\Http\Request), Object(Closure))
+#33 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks.php(22): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#34 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks->handle(Object(Illuminate\Http\Request), Object(Closure))
+#35 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePathEncoding.php(26): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#36 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePathEncoding->handle(Object(Illuminate\Http\Request), Object(Closure))
+#37 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#38 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(175): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#39 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(144): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter(Object(Illuminate\Http\Request))
+#40 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(607): Illuminate\Foundation\Http\Kernel->handle(Object(Illuminate\Http\Request))
+#41 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(573): Illuminate\Foundation\Testing\TestCase->call('POST', '/api/login', Array, Array, Array, Array, '{"email":"test@...')
+#42 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(411): Illuminate\Foundation\Testing\TestCase->json('POST', '/api/login', Array, Array, 0)
+#43 C:\laragon\www\sipandik\tests\Feature\AuthTest.php(64): Illuminate\Foundation\Testing\TestCase->postJson('/api/login', Array)
+#44 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Factories\TestCaseMethodFactory.php(168): P\Tests\Feature\AuthTest->{closure}()
+#45 [internal function]: P\Tests\Feature\AuthTest->Pest\Factories\{closure}()
+#46 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Concerns\Testable.php(429): call_user_func_array(Object(Closure), Array)
+#47 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Support\ExceptionTrace.php(26): P\Tests\Feature\AuthTest->Pest\Concerns\{closure}()
+#48 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Concerns\Testable.php(429): Pest\Support\ExceptionTrace::ensure(Object(Closure))
+#49 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Concerns\Testable.php(331): P\Tests\Feature\AuthTest->__callClosure(Object(Closure), Array)
+#50 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Factories\TestCaseFactory.php(169) : eval()'d code(44): P\Tests\Feature\AuthTest->__runTest(Object(Closure))
+#51 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestCase.php(1326): P\Tests\Feature\AuthTest->__pest_evaluable_user_can_login_with_valid_credentials()
+#52 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestCase.php(519): PHPUnit\Framework\TestCase->runTest()
+#53 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestRunner\TestRunner.php(99): PHPUnit\Framework\TestCase->runBare()
+#54 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestCase.php(359): PHPUnit\Framework\TestRunner->run(Object(P\Tests\Feature\AuthTest))
+#55 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestCase->run()
+#56 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestSuite->run()
+#57 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestSuite->run()
+#58 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\TextUI\TestRunner.php(64): PHPUnit\Framework\TestSuite->run()
+#59 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\TextUI\Application.php(229): PHPUnit\TextUI\TestRunner->run(Object(PHPUnit\TextUI\Configuration\Configuration), Object(PHPUnit\Runner\ResultCache\DefaultResultCache), Object(PHPUnit\Framework\TestSuite))
+#60 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Kernel.php(103): PHPUnit\TextUI\Application->run(Array)
+#61 C:\laragon\www\sipandik\vendor\pestphp\pest\bin\pest(184): Pest\Kernel->handle(Array, Array)
+#62 C:\laragon\www\sipandik\vendor\pestphp\pest\bin\pest(192): {closure}()
+#63 {main}
+
+----------------------------------------------------------------------------------
+
+Call to undefined method App\Models\User::createToken()
+
+  at tests\Feature\AuthTest.php:69
+     65Γûò         'email' => 'test@example.com',
+     66Γûò         'password' => 'password123',
+     67Γûò     ]);
+     68Γûò 
+  Γ₧£  69Γûò     $response->assertOk()
+     70Γûò         ->assertJsonStructure(['message', 'user', 'token']);
+     71Γûò });
+     72Γûò 
+     73Γûò test('login fails with wrong password', function () {
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\AuthTest > authenticated user can get profile  BadMethodCallException   
+  Call to undefined method App\Models\User::withAccessToken()
+
+  at vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+     63Γûò      * @throws \BadMethodCallException
+     64Γûò      */
+     65Γûò     protected static function throwBadMethodCallException($method)
+     66Γûò     {
+  Γ₧£  67Γûò         throw new BadMethodCallException(sprintf(
+     68Γûò             'Call to undefined method %s::%s()', static::class, $method
+     69Γûò         ));
+     70Γûò     }
+     71Γûò }
+
+  1   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+  2   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:36
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\AuthTest > user can logout  BadMethodCallException   
+  Call to undefined method App\Models\User::withAccessToken()
+
+  at vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+     63Γûò      * @throws \BadMethodCallException
+     64Γûò      */
+     65Γûò     protected static function throwBadMethodCallException($method)
+     66Γûò     {
+  Γ₧£  67Γûò         throw new BadMethodCallException(sprintf(
+     68Γûò             'Call to undefined method %s::%s()', static::class, $method
+     69Γûò         ));
+     70Γûò     }
+     71Γûò }
+
+  1   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+  2   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:36
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\BugReportApiTest > user can create bug report  BadMethodCallException   
+  Call to undefined method App\Models\User::withAccessToken()
+
+  at vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+     63Γûò      * @throws \BadMethodCallException
+     64Γûò      */
+     65Γûò     protected static function throwBadMethodCallException($method)
+     66Γûò     {
+  Γ₧£  67Γûò         throw new BadMethodCallException(sprintf(
+     68Γûò             'Call to undefined method %s::%s()', static::class, $method
+     69Γûò         ));
+     70Γûò     }
+     71Γûò }
+
+  1   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+  2   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:36
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\BugReportApiTest > bug report requires all mandatory fields  BadMethodCallException   
+  Call to undefined method App\Models\User::withAccessToken()
+
+  at vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+     63Γûò      * @throws \BadMethodCallException
+     64Γûò      */
+     65Γûò     protected static function throwBadMethodCallException($method)
+     66Γûò     {
+  Γ₧£  67Γûò         throw new BadMethodCallException(sprintf(
+     68Γûò             'Call to undefined method %s::%s()', static::class, $method
+     69Γûò         ));
+     70Γûò     }
+     71Γûò }
+
+  1   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+  2   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:36
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\BugReportApiTest > user can view their bug reports  BadMethodCallException   
+  Call to undefined method App\Models\User::withAccessToken()
+
+  at vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+     63Γûò      * @throws \BadMethodCallException
+     64Γûò      */
+     65Γûò     protected static function throwBadMethodCallException($method)
+     66Γûò     {
+  Γ₧£  67Γûò         throw new BadMethodCallException(sprintf(
+     68Γûò             'Call to undefined method %s::%s()', static::class, $method
+     69Γûò         ));
+     70Γûò     }
+     71Γûò }
+
+  1   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+  2   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:36
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\BugReportApiTest > user can view single bug report  BadMethodCallException   
+  Call to undefined method App\Models\User::withAccessToken()
+
+  at vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+     63Γûò      * @throws \BadMethodCallException
+     64Γûò      */
+     65Γûò     protected static function throwBadMethodCallException($method)
+     66Γûò     {
+  Γ₧£  67Γûò         throw new BadMethodCallException(sprintf(
+     68Γûò             'Call to undefined method %s::%s()', static::class, $method
+     69Γûò         ));
+     70Γûò     }
+     71Γûò }
+
+  1   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+  2   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:36
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\BugReportApiTest > user cannot view other users bug report  BadMethodCallException   
+  Call to undefined method App\Models\User::withAccessToken()
+
+  at vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+     63Γûò      * @throws \BadMethodCallException
+     64Γûò      */
+     65Γûò     protected static function throwBadMethodCallException($method)
+     66Γûò     {
+  Γ₧£  67Γûò         throw new BadMethodCallException(sprintf(
+     68Γûò             'Call to undefined method %s::%s()', static::class, $method
+     69Γûò         ));
+     70Γûò     }
+     71Γûò }
+
+  1   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+  2   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:36
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\BugReportApiTest > admin can view all bug reports  BadMethodCallException   
+  Call to undefined method App\Models\User::withAccessToken()
+
+  at vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+     63Γûò      * @throws \BadMethodCallException
+     64Γûò      */
+     65Γûò     protected static function throwBadMethodCallException($method)
+     66Γûò     {
+  Γ₧£  67Γûò         throw new BadMethodCallException(sprintf(
+     68Γûò             'Call to undefined method %s::%s()', static::class, $method
+     69Γûò         ));
+     70Γûò     }
+     71Γûò }
+
+  1   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+  2   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:36
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\BugReportApiTest > admin can update bug report status  BadMethodCallException   
+  Call to undefined method App\Models\User::withAccessToken()
+
+  at vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+     63Γûò      * @throws \BadMethodCallException
+     64Γûò      */
+     65Γûò     protected static function throwBadMethodCallException($method)
+     66Γûò     {
+  Γ₧£  67Γûò         throw new BadMethodCallException(sprintf(
+     68Γûò             'Call to undefined method %s::%s()', static::class, $method
+     69Γûò         ));
+     70Γûò     }
+     71Γûò }
+
+  1   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+  2   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:36
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\BugReportApiTest > non-admin cannot access admin endpoints  BadMethodCallException   
+  Call to undefined method App\Models\User::withAccessToken()
+
+  at vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+     63Γûò      * @throws \BadMethodCallException
+     64Γûò      */
+     65Γûò     protected static function throwBadMethodCallException($method)
+     66Γûò     {
+  Γ₧£  67Γûò         throw new BadMethodCallException(sprintf(
+     68Γûò             'Call to undefined method %s::%s()', static::class, $method
+     69Γûò         ));
+     70Γûò     }
+     71Γûò }
+
+  1   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+  2   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:36
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\BugReportTest > it prevents unauthenticated access to bug reports  RouteNotFoundException   
+  Route [user.bug-reports.index] not defined.
+
+  at vendor\laravel\framework\src\Illuminate\Routing\UrlGenerator.php:526
+    522Γûò             ! is_null($url = call_user_func($this->missingNamedRouteResolver, $name, $parameters, $absolute))) {
+    523Γûò             return $url;
+    524Γûò         }
+    525Γûò 
+  Γ₧£ 526Γûò         throw new RouteNotFoundException("Route [{$name}] not defined.");
+    527Γûò     }
+    528Γûò 
+    529Γûò     /**
+    530Γûò      * Get the URL for a given route instance.
+
+  1   vendor\laravel\framework\src\Illuminate\Routing\UrlGenerator.php:526
+  2   vendor\laravel\framework\src\Illuminate\Foundation\helpers.php:871
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\BugReportTest > user can view their own bug reports  RouteNotFoundException   
+  Route [user.bug-reports.index] not defined.
+
+  at vendor\laravel\framework\src\Illuminate\Routing\UrlGenerator.php:526
+    522Γûò             ! is_null($url = call_user_func($this->missingNamedRouteResolver, $name, $parameters, $absolute))) {
+    523Γûò             return $url;
+    524Γûò         }
+    525Γûò 
+  Γ₧£ 526Γûò         throw new RouteNotFoundException("Route [{$name}] not defined.");
+    527Γûò     }
+    528Γûò 
+    529Γûò     /**
+    530Γûò      * Get the URL for a given route instance.
+
+  1   vendor\laravel\framework\src\Illuminate\Routing\UrlGenerator.php:526
+  2   vendor\laravel\framework\src\Illuminate\Foundation\helpers.php:871
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\BugReportTest > user can create a bug report  RouteNotFoundException   
+  Route [user.bug-reports.store] not defined.
+
+  at vendor\laravel\framework\src\Illuminate\Routing\UrlGenerator.php:526
+    522Γûò             ! is_null($url = call_user_func($this->missingNamedRouteResolver, $name, $parameters, $absolute))) {
+    523Γûò             return $url;
+    524Γûò         }
+    525Γûò 
+  Γ₧£ 526Γûò         throw new RouteNotFoundException("Route [{$name}] not defined.");
+    527Γûò     }
+    528Γûò 
+    529Γûò     /**
+    530Γûò      * Get the URL for a given route instance.
+
+  1   vendor\laravel\framework\src\Illuminate\Routing\UrlGenerator.php:526
+  2   vendor\laravel\framework\src\Illuminate\Foundation\helpers.php:871
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\BugReportTest > user cannot view bug reports belonging to others  RouteNotFoundException   
+  Route [user.bug-reports.show] not defined.
+
+  at vendor\laravel\framework\src\Illuminate\Routing\UrlGenerator.php:526
+    522Γûò             ! is_null($url = call_user_func($this->missingNamedRouteResolver, $name, $parameters, $absolute))) {
+    523Γûò             return $url;
+    524Γûò         }
+    525Γûò 
+  Γ₧£ 526Γûò         throw new RouteNotFoundException("Route [{$name}] not defined.");
+    527Γûò     }
+    528Γûò 
+    529Γûò     /**
+    530Γûò      * Get the URL for a given route instance.
+
+  1   vendor\laravel\framework\src\Illuminate\Routing\UrlGenerator.php:526
+  2   vendor\laravel\framework\src\Illuminate\Foundation\helpers.php:871
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\BugReportTest > admin can update bug report status  RouteNotFoundException   
+  Route [admin.bug-reports.update-status] not defined.
+
+  at vendor\laravel\framework\src\Illuminate\Routing\UrlGenerator.php:526
+    522Γûò             ! is_null($url = call_user_func($this->missingNamedRouteResolver, $name, $parameters, $absolute))) {
+    523Γûò             return $url;
+    524Γûò         }
+    525Γûò 
+  Γ₧£ 526Γûò         throw new RouteNotFoundException("Route [{$name}] not defined.");
+    527Γûò     }
+    528Γûò 
+    529Γûò     /**
+    530Γûò      * Get the URL for a given route instance.
+
+  1   vendor\laravel\framework\src\Illuminate\Routing\UrlGenerator.php:526
+  2   vendor\laravel\framework\src\Illuminate\Foundation\helpers.php:871
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\DataRequestApiTest > user can create data request  BadMethodCallException   
+  Call to undefined method App\Models\User::withAccessToken()
+
+  at vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+     63Γûò      * @throws \BadMethodCallException
+     64Γûò      */
+     65Γûò     protected static function throwBadMethodCallException($method)
+     66Γûò     {
+  Γ₧£  67Γûò         throw new BadMethodCallException(sprintf(
+     68Γûò             'Call to undefined method %s::%s()', static::class, $method
+     69Γûò         ));
+     70Γûò     }
+     71Γûò }
+
+  1   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+  2   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:36
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\DataRequestApiTest > data request requires mandatory fields  BadMethodCallException   
+  Call to undefined method App\Models\User::withAccessToken()
+
+  at vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+     63Γûò      * @throws \BadMethodCallException
+     64Γûò      */
+     65Γûò     protected static function throwBadMethodCallException($method)
+     66Γûò     {
+  Γ₧£  67Γûò         throw new BadMethodCallException(sprintf(
+     68Γûò             'Call to undefined method %s::%s()', static::class, $method
+     69Γûò         ));
+     70Γûò     }
+     71Γûò }
+
+  1   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+  2   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:36
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\DataRequestApiTest > user can view their data requests  BadMethodCallException   
+  Call to undefined method App\Models\User::withAccessToken()
+
+  at vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+     63Γûò      * @throws \BadMethodCallException
+     64Γûò      */
+     65Γûò     protected static function throwBadMethodCallException($method)
+     66Γûò     {
+  Γ₧£  67Γûò         throw new BadMethodCallException(sprintf(
+     68Γûò             'Call to undefined method %s::%s()', static::class, $method
+     69Γûò         ));
+     70Γûò     }
+     71Γûò }
+
+  1   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+  2   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:36
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\DataRequestApiTest > user can view single data request  BadMethodCallException   
+  Call to undefined method App\Models\User::withAccessToken()
+
+  at vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+     63Γûò      * @throws \BadMethodCallException
+     64Γûò      */
+     65Γûò     protected static function throwBadMethodCallException($method)
+     66Γûò     {
+  Γ₧£  67Γûò         throw new BadMethodCallException(sprintf(
+     68Γûò             'Call to undefined method %s::%s()', static::class, $method
+     69Γûò         ));
+     70Γûò     }
+     71Γûò }
+
+  1   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+  2   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:36
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\DataRequestApiTest > admin can view all data requests  BadMethodCallException   
+  Call to undefined method App\Models\User::withAccessToken()
+
+  at vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+     63Γûò      * @throws \BadMethodCallException
+     64Γûò      */
+     65Γûò     protected static function throwBadMethodCallException($method)
+     66Γûò     {
+  Γ₧£  67Γûò         throw new BadMethodCallException(sprintf(
+     68Γûò             'Call to undefined method %s::%s()', static::class, $method
+     69Γûò         ));
+     70Γûò     }
+     71Γûò }
+
+  1   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+  2   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:36
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\DataRequestApiTest > admin can update data request status  BadMethodCallException   
+  Call to undefined method App\Models\User::withAccessToken()
+
+  at vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+     63Γûò      * @throws \BadMethodCallException
+     64Γûò      */
+     65Γûò     protected static function throwBadMethodCallException($method)
+     66Γûò     {
+  Γ₧£  67Γûò         throw new BadMethodCallException(sprintf(
+     68Γûò             'Call to undefined method %s::%s()', static::class, $method
+     69Γûò         ));
+     70Γûò     }
+     71Γûò }
+
+  1   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+  2   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:36
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\DataRequestApiTest > admin can reject data request with reason  BadMethodCallException   
+  Call to undefined method App\Models\User::withAccessToken()
+
+  at vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+     63Γûò      * @throws \BadMethodCallException
+     64Γûò      */
+     65Γûò     protected static function throwBadMethodCallException($method)
+     66Γûò     {
+  Γ₧£  67Γûò         throw new BadMethodCallException(sprintf(
+     68Γûò             'Call to undefined method %s::%s()', static::class, $method
+     69Γûò         ));
+     70Γûò     }
+     71Γûò }
+
+  1   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:67
+  2   vendor\laravel\framework\src\Illuminate\Support\Traits\ForwardsCalls.php:36
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\DataRequestTest > user can create a data request  RouteNotFoundException   
+  Route [user.data-requests.store] not defined.
+
+  at vendor\laravel\framework\src\Illuminate\Routing\UrlGenerator.php:526
+    522Γûò             ! is_null($url = call_user_func($this->missingNamedRouteResolver, $name, $parameters, $absolute))) {
+    523Γûò             return $url;
+    524Γûò         }
+    525Γûò 
+  Γ₧£ 526Γûò         throw new RouteNotFoundException("Route [{$name}] not defined.");
+    527Γûò     }
+    528Γûò 
+    529Γûò     /**
+    530Γûò      * Get the URL for a given route instance.
+
+  1   vendor\laravel\framework\src\Illuminate\Routing\UrlGenerator.php:526
+  2   vendor\laravel\framework\src\Illuminate\Foundation\helpers.php:871
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\DataRequestTest > admin can upload data file  RouteNotFoundException   
+  Route [admin.data-requests.upload] not defined.
+
+  at vendor\laravel\framework\src\Illuminate\Routing\UrlGenerator.php:526
+    522Γûò             ! is_null($url = call_user_func($this->missingNamedRouteResolver, $name, $parameters, $absolute))) {
+    523Γûò             return $url;
+    524Γûò         }
+    525Γûò 
+  Γ₧£ 526Γûò         throw new RouteNotFoundException("Route [{$name}] not defined.");
+    527Γûò     }
+    528Γûò 
+    529Γûò     /**
+    530Γûò      * Get the URL for a given route instance.
+
+  1   vendor\laravel\framework\src\Illuminate\Routing\UrlGenerator.php:526
+  2   vendor\laravel\framework\src\Illuminate\Foundation\helpers.php:871
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\DataRequestTest > user can download available data  RouteNotFoundException   
+  Route [user.data-requests.download] not defined.
+
+  at vendor\laravel\framework\src\Illuminate\Routing\UrlGenerator.php:526
+    522Γûò             ! is_null($url = call_user_func($this->missingNamedRouteResolver, $name, $parameters, $absolute))) {
+    523Γûò             return $url;
+    524Γûò         }
+    525Γûò 
+  Γ₧£ 526Γûò         throw new RouteNotFoundException("Route [{$name}] not defined.");
+    527Γûò     }
+    528Γûò 
+    529Γûò     /**
+    530Γûò      * Get the URL for a given route instance.
+
+  1   vendor\laravel\framework\src\Illuminate\Routing\UrlGenerator.php:526
+  2   vendor\laravel\framework\src\Illuminate\Foundation\helpers.php:871
+
+
+  Tests:    27 failed, 11 passed (21 assertions)
+  Duration: 2.27s
+

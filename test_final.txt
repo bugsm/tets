@@ -1,0 +1,406 @@
+
+   PASS  Tests\Unit\ExampleTest
+  Γ£ô that true is tΓÇª 0.01s  
+
+   PASS  Tests\Feature\ApiTest
+  Γ£ô can get list oΓÇª 0.89s  
+  Γ£ô can get list oΓÇª 0.02s  
+  Γ£ô can get list oΓÇª 0.02s  
+  Γ£ô home page retuΓÇª 0.02s  
+
+   FAIL  Tests\Feature\AuthTest
+  Γ¿» user can regisΓÇª 0.05s  
+  Γ£ô registration fΓÇª 0.02s  
+  Γ£ô registration fΓÇª 0.01s  
+  Γ¿» user can loginΓÇª 0.02s  
+  Γ£ô login fails wiΓÇª 0.23s  
+  Γ£ô login fails wiΓÇª 0.23s  
+  Γ£ô authenticatedΓÇª  0.04s  
+  Γ£ô unauthenticateΓÇª 0.01s  
+  Γ£ô user can logouΓÇª 0.02s  
+
+   PASS  Tests\Feature\BugReportApiTest
+  Γ£ô user can creatΓÇª 0.03s  
+  Γ£ô bug report reqΓÇª 0.02s  
+  Γ£ô user can viewΓÇª  0.03s  
+  Γ£ô user can viewΓÇª  0.02s  
+  Γ£ô user cannot viΓÇª 0.02s  
+  Γ£ô admin can viewΓÇª 0.03s  
+  Γ£ô admin can updaΓÇª 0.02s  
+  Γ£ô non-admin cannΓÇª 0.02s  
+
+   PASS  Tests\Feature\DataRequestApiTest
+  Γ£ô user can creatΓÇª 0.02s  
+  Γ£ô data request rΓÇª 0.02s  
+  Γ£ô user can viewΓÇª  0.02s  
+  Γ£ô user can viewΓÇª  0.02s  
+  Γ£ô admin can viewΓÇª 0.02s  
+  Γ£ô admin can updaΓÇª 0.02s  
+  Γ£ô admin can rejeΓÇª 0.02s  
+
+   PASS  Tests\Feature\ExampleTest
+  Γ£ô the applicatioΓÇª 0.02s  
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\FeaturΓÇª   
+  Expected response status code [201] but received 500.
+Failed asserting that 500 is identical to 201.
+
+The following exception occurred during the last request:
+
+PDOException: SQLSTATE[HY000]: General error: 1 no such table: personal_access_tokens in C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Connection.php:571
+Stack trace:
+#0 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Connection.php(571): PDO->prepare('insert into "pe...')
+#1 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Connection.php(820): Illuminate\Database\Connection->Illuminate\Database\{closure}('insert into "pe...', Array)
+#2 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Connection.php(787): Illuminate\Database\Connection->runQueryCallback('insert into "pe...', Array, Object(Closure))
+#3 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Connection.php(566): Illuminate\Database\Connection->run('insert into "pe...', Array, Object(Closure))
+#4 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Connection.php(530): Illuminate\Database\Connection->statement('insert into "pe...', Array)
+#5 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Query\Processors\Processor.php(32): Illuminate\Database\Connection->insert('insert into "pe...', Array)
+#6 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Query\Builder.php(3897): Illuminate\Database\Query\Processors\Processor->processInsertGetId(Object(Illuminate\Database\Query\Builder), 'insert into "pe...', Array, 'id')
+#7 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Builder.php(2235): Illuminate\Database\Query\Builder->insertGetId(Array, 'id')
+#8 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1436): Illuminate\Database\Eloquent\Builder->__call('insertGetId', Array)
+#9 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1401): Illuminate\Database\Eloquent\Model->insertAndSetId(Object(Illuminate\Database\Eloquent\Builder), Array)
+#10 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1240): Illuminate\Database\Eloquent\Model->performInsert(Object(Illuminate\Database\Eloquent\Builder))
+#11 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Relations\HasOneOrMany.php(373): Illuminate\Database\Eloquent\Model->save()
+#12 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Support\helpers.php(390): Illuminate\Database\Eloquent\Relations\HasOneOrMany->Illuminate\Database\Eloquent\Relations\{closure}(Object(Laravel\Sanctum\PersonalAccessToken))
+#13 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Relations\HasOneOrMany.php(370): tap(Object(Laravel\Sanctum\PersonalAccessToken), Object(Closure))
+#14 C:\laragon\www\sipandik\vendor\laravel\sanctum\src\HasApiTokens.php(64): Illuminate\Database\Eloquent\Relations\HasOneOrMany->create(Array)
+#15 C:\laragon\www\sipandik\app\Http\Controllers\Api\AuthController.php(35): App\Models\User->createToken('auth_token')
+#16 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\ControllerDispatcher.php(46): App\Http\Controllers\Api\AuthController->register(Object(Illuminate\Http\Request))
+#17 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Route.php(265): Illuminate\Routing\ControllerDispatcher->dispatch(Object(Illuminate\Routing\Route), Object(App\Http\Controllers\Api\AuthController), 'register')
+#18 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Route.php(211): Illuminate\Routing\Route->runController()
+#19 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(822): Illuminate\Routing\Route->run()
+#20 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Routing\Router->Illuminate\Routing\{closure}(Object(Illuminate\Http\Request))
+#21 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Middleware\SubstituteBindings.php(50): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#22 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Routing\Middleware\SubstituteBindings->handle(Object(Illuminate\Http\Request), Object(Closure))
+#23 C:\laragon\www\sipandik\app\Http\Middleware\ForceJsonResponse.php(18): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#24 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): App\Http\Middleware\ForceJsonResponse->handle(Object(Illuminate\Http\Request), Object(Closure))
+#25 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#26 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(821): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#27 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(800): Illuminate\Routing\Router->runRouteWithinStack(Object(Illuminate\Routing\Route), Object(Illuminate\Http\Request))
+#28 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(764): Illuminate\Routing\Router->runRoute(Object(Illuminate\Http\Request), Object(Illuminate\Routing\Route))
+#29 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(753): Illuminate\Routing\Router->dispatchToRoute(Object(Illuminate\Http\Request))
+#30 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(200): Illuminate\Routing\Router->dispatch(Object(Illuminate\Http\Request))
+#31 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Foundation\Http\Kernel->Illuminate\Foundation\Http\{closure}(Object(Illuminate\Http\Request))
+#32 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#33 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull.php(31): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle(Object(Illuminate\Http\Request), Object(Closure))
+#34 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull->handle(Object(Illuminate\Http\Request), Object(Closure))
+#35 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#36 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TrimStrings.php(51): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle(Object(Illuminate\Http\Request), Object(Closure))
+#37 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\TrimStrings->handle(Object(Illuminate\Http\Request), Object(Closure))
+#38 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePostSize.php(27): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#39 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePostSize->handle(Object(Illuminate\Http\Request), Object(Closure))
+#40 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance.php(109): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#41 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance->handle(Object(Illuminate\Http\Request), Object(Closure))
+#42 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\HandleCors.php(61): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#43 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\HandleCors->handle(Object(Illuminate\Http\Request), Object(Closure))
+#44 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\TrustProxies.php(58): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#45 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\TrustProxies->handle(Object(Illuminate\Http\Request), Object(Closure))
+#46 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks.php(22): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#47 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks->handle(Object(Illuminate\Http\Request), Object(Closure))
+#48 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePathEncoding.php(26): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#49 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePathEncoding->handle(Object(Illuminate\Http\Request), Object(Closure))
+#50 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#51 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(175): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#52 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(144): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter(Object(Illuminate\Http\Request))
+#53 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(607): Illuminate\Foundation\Http\Kernel->handle(Object(Illuminate\Http\Request))
+#54 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(573): Illuminate\Foundation\Testing\TestCase->call('POST', '/api/register', Array, Array, Array, Array, '{"name":"Test U...')
+#55 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(411): Illuminate\Foundation\Testing\TestCase->json('POST', '/api/register', Array, Array, 0)
+#56 C:\laragon\www\sipandik\tests\Feature\AuthTest.php(19): Illuminate\Foundation\Testing\TestCase->postJson('/api/register', Array)
+#57 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Factories\TestCaseMethodFactory.php(168): P\Tests\Feature\AuthTest->{closure}()
+#58 [internal function]: P\Tests\Feature\AuthTest->Pest\Factories\{closure}()
+#59 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Concerns\Testable.php(429): call_user_func_array(Object(Closure), Array)
+#60 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Support\ExceptionTrace.php(26): P\Tests\Feature\AuthTest->Pest\Concerns\{closure}()
+#61 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Concerns\Testable.php(429): Pest\Support\ExceptionTrace::ensure(Object(Closure))
+#62 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Concerns\Testable.php(331): P\Tests\Feature\AuthTest->__callClosure(Object(Closure), Array)
+#63 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Factories\TestCaseFactory.php(169) : eval()'d code(17): P\Tests\Feature\AuthTest->__runTest(Object(Closure))
+#64 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestCase.php(1326): P\Tests\Feature\AuthTest->__pest_evaluable_user_can_register_with_valid_data()
+#65 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestCase.php(519): PHPUnit\Framework\TestCase->runTest()
+#66 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestRunner\TestRunner.php(99): PHPUnit\Framework\TestCase->runBare()
+#67 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestCase.php(359): PHPUnit\Framework\TestRunner->run(Object(P\Tests\Feature\AuthTest))
+#68 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestCase->run()
+#69 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestSuite->run()
+#70 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestSuite->run()
+#71 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\TextUI\TestRunner.php(64): PHPUnit\Framework\TestSuite->run()
+#72 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\TextUI\Application.php(229): PHPUnit\TextUI\TestRunner->run(Object(PHPUnit\TextUI\Configuration\Configuration), Object(PHPUnit\Runner\ResultCache\DefaultResultCache), Object(PHPUnit\Framework\TestSuite))
+#73 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Kernel.php(103): PHPUnit\TextUI\Application->run(Array)
+#74 C:\laragon\www\sipandik\vendor\pestphp\pest\bin\pest(184): Pest\Kernel->handle(Array, Array)
+#75 C:\laragon\www\sipandik\vendor\pestphp\pest\bin\pest(192): {closure}()
+#76 {main}
+
+Next Illuminate\Database\QueryException: SQLSTATE[HY000]: General error: 1 no such table: personal_access_tokens (Connection: sqlite, Database: database/testing.sqlite, SQL: insert into "personal_access_tokens" ("name", "token", "abilities", "expires_at", "tokenable_id", "tokenable_type", "updated_at", "created_at") values (auth_token, b093a51dfd9855fa46b00a73e13a602b275d9670a65f3f635718a9d50a78af2c, ["*"], ?, 019badb4-7db6-72a4-8454-8e8e6f08304c, App\Models\User, 2026-01-11 15:37:25, 2026-01-11 15:37:25)) in C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Connection.php:831
+Stack trace:
+#0 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Connection.php(787): Illuminate\Database\Connection->runQueryCallback('insert into "pe...', Array, Object(Closure))
+#1 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Connection.php(566): Illuminate\Database\Connection->run('insert into "pe...', Array, Object(Closure))
+#2 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Connection.php(530): Illuminate\Database\Connection->statement('insert into "pe...', Array)
+#3 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Query\Processors\Processor.php(32): Illuminate\Database\Connection->insert('insert into "pe...', Array)
+#4 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Query\Builder.php(3897): Illuminate\Database\Query\Processors\Processor->processInsertGetId(Object(Illuminate\Database\Query\Builder), 'insert into "pe...', Array, 'id')
+#5 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Builder.php(2235): Illuminate\Database\Query\Builder->insertGetId(Array, 'id')
+#6 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1436): Illuminate\Database\Eloquent\Builder->__call('insertGetId', Array)
+#7 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1401): Illuminate\Database\Eloquent\Model->insertAndSetId(Object(Illuminate\Database\Eloquent\Builder), Array)
+#8 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1240): Illuminate\Database\Eloquent\Model->performInsert(Object(Illuminate\Database\Eloquent\Builder))
+#9 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Relations\HasOneOrMany.php(373): Illuminate\Database\Eloquent\Model->save()
+#10 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Support\helpers.php(390): Illuminate\Database\Eloquent\Relations\HasOneOrMany->Illuminate\Database\Eloquent\Relations\{closure}(Object(Laravel\Sanctum\PersonalAccessToken))
+#11 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Relations\HasOneOrMany.php(370): tap(Object(Laravel\Sanctum\PersonalAccessToken), Object(Closure))
+#12 C:\laragon\www\sipandik\vendor\laravel\sanctum\src\HasApiTokens.php(64): Illuminate\Database\Eloquent\Relations\HasOneOrMany->create(Array)
+#13 C:\laragon\www\sipandik\app\Http\Controllers\Api\AuthController.php(35): App\Models\User->createToken('auth_token')
+#14 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\ControllerDispatcher.php(46): App\Http\Controllers\Api\AuthController->register(Object(Illuminate\Http\Request))
+#15 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Route.php(265): Illuminate\Routing\ControllerDispatcher->dispatch(Object(Illuminate\Routing\Route), Object(App\Http\Controllers\Api\AuthController), 'register')
+#16 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Route.php(211): Illuminate\Routing\Route->runController()
+#17 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(822): Illuminate\Routing\Route->run()
+#18 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Routing\Router->Illuminate\Routing\{closure}(Object(Illuminate\Http\Request))
+#19 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Middleware\SubstituteBindings.php(50): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#20 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Routing\Middleware\SubstituteBindings->handle(Object(Illuminate\Http\Request), Object(Closure))
+#21 C:\laragon\www\sipandik\app\Http\Middleware\ForceJsonResponse.php(18): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#22 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): App\Http\Middleware\ForceJsonResponse->handle(Object(Illuminate\Http\Request), Object(Closure))
+#23 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#24 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(821): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#25 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(800): Illuminate\Routing\Router->runRouteWithinStack(Object(Illuminate\Routing\Route), Object(Illuminate\Http\Request))
+#26 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(764): Illuminate\Routing\Router->runRoute(Object(Illuminate\Http\Request), Object(Illuminate\Routing\Route))
+#27 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(753): Illuminate\Routing\Router->dispatchToRoute(Object(Illuminate\Http\Request))
+#28 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(200): Illuminate\Routing\Router->dispatch(Object(Illuminate\Http\Request))
+#29 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Foundation\Http\Kernel->Illuminate\Foundation\Http\{closure}(Object(Illuminate\Http\Request))
+#30 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#31 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull.php(31): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle(Object(Illuminate\Http\Request), Object(Closure))
+#32 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull->handle(Object(Illuminate\Http\Request), Object(Closure))
+#33 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#34 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TrimStrings.php(51): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle(Object(Illuminate\Http\Request), Object(Closure))
+#35 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\TrimStrings->handle(Object(Illuminate\Http\Request), Object(Closure))
+#36 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePostSize.php(27): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#37 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePostSize->handle(Object(Illuminate\Http\Request), Object(Closure))
+#38 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance.php(109): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#39 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance->handle(Object(Illuminate\Http\Request), Object(Closure))
+#40 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\HandleCors.php(61): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#41 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\HandleCors->handle(Object(Illuminate\Http\Request), Object(Closure))
+#42 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\TrustProxies.php(58): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#43 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\TrustProxies->handle(Object(Illuminate\Http\Request), Object(Closure))
+#44 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks.php(22): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#45 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks->handle(Object(Illuminate\Http\Request), Object(Closure))
+#46 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePathEncoding.php(26): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#47 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePathEncoding->handle(Object(Illuminate\Http\Request), Object(Closure))
+#48 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#49 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(175): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#50 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(144): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter(Object(Illuminate\Http\Request))
+#51 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(607): Illuminate\Foundation\Http\Kernel->handle(Object(Illuminate\Http\Request))
+#52 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(573): Illuminate\Foundation\Testing\TestCase->call('POST', '/api/register', Array, Array, Array, Array, '{"name":"Test U...')
+#53 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(411): Illuminate\Foundation\Testing\TestCase->json('POST', '/api/register', Array, Array, 0)
+#54 C:\laragon\www\sipandik\tests\Feature\AuthTest.php(19): Illuminate\Foundation\Testing\TestCase->postJson('/api/register', Array)
+#55 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Factories\TestCaseMethodFactory.php(168): P\Tests\Feature\AuthTest->{closure}()
+#56 [internal function]: P\Tests\Feature\AuthTest->Pest\Factories\{closure}()
+#57 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Concerns\Testable.php(429): call_user_func_array(Object(Closure), Array)
+#58 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Support\ExceptionTrace.php(26): P\Tests\Feature\AuthTest->Pest\Concerns\{closure}()
+#59 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Concerns\Testable.php(429): Pest\Support\ExceptionTrace::ensure(Object(Closure))
+#60 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Concerns\Testable.php(331): P\Tests\Feature\AuthTest->__callClosure(Object(Closure), Array)
+#61 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Factories\TestCaseFactory.php(169) : eval()'d code(17): P\Tests\Feature\AuthTest->__runTest(Object(Closure))
+#62 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestCase.php(1326): P\Tests\Feature\AuthTest->__pest_evaluable_user_can_register_with_valid_data()
+#63 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestCase.php(519): PHPUnit\Framework\TestCase->runTest()
+#64 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestRunner\TestRunner.php(99): PHPUnit\Framework\TestCase->runBare()
+#65 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestCase.php(359): PHPUnit\Framework\TestRunner->run(Object(P\Tests\Feature\AuthTest))
+#66 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestCase->run()
+#67 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestSuite->run()
+#68 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestSuite->run()
+#69 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\TextUI\TestRunner.php(64): PHPUnit\Framework\TestSuite->run()
+#70 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\TextUI\Application.php(229): PHPUnit\TextUI\TestRunner->run(Object(PHPUnit\TextUI\Configuration\Configuration), Object(PHPUnit\Runner\ResultCache\DefaultResultCache), Object(PHPUnit\Framework\TestSuite))
+#71 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Kernel.php(103): PHPUnit\TextUI\Application->run(Array)
+#72 C:\laragon\www\sipandik\vendor\pestphp\pest\bin\pest(184): Pest\Kernel->handle(Array, Array)
+#73 C:\laragon\www\sipandik\vendor\pestphp\pest\bin\pest(192): {closure}()
+#74 {main}
+
+----------------------------------------------------------------------------------
+
+SQLSTATE[HY000]: General error: 1 no such table: personal_access_tokens (Connection: sqlite, Database: database/testing.sqlite, SQL: insert into "personal_access_tokens" ("name", "token", "abilities", "expires_at", "tokenable_id", "tokenable_type", "updated_at", "created_at") values (auth_token, b093a51dfd9855fa46b00a73e13a602b275d9670a65f3f635718a9d50a78af2c, ["*"], ?, 019badb4-7db6-72a4-8454-8e8e6f08304c, App\Models\User, 2026-01-11 15:37:25, 2026-01-11 15:37:25))
+
+  at tests\Feature\AuthTest.php:26
+     22Γûò         'password' => 'password123',
+     23Γûò         'password_confirmation' => 'password123',
+     24Γûò     ]);
+     25Γûò 
+  Γ₧£  26Γûò     $response->assertStatus(201)
+     27Γûò         ->assertJsonStructure(['message', 'user', 'token']);
+     28Γûò 
+     29Γûò     $this->assertDatabaseHas('users', [
+     30Γûò         'email' => 'test@example.com',
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\FeaturΓÇª   
+  Expected response status code [200] but received 500.
+Failed asserting that 500 is identical to 200.
+
+The following exception occurred during the last request:
+
+PDOException: SQLSTATE[HY000]: General error: 1 no such table: personal_access_tokens in C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Connection.php:571
+Stack trace:
+#0 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Connection.php(571): PDO->prepare('insert into "pe...')
+#1 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Connection.php(820): Illuminate\Database\Connection->Illuminate\Database\{closure}('insert into "pe...', Array)
+#2 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Connection.php(787): Illuminate\Database\Connection->runQueryCallback('insert into "pe...', Array, Object(Closure))
+#3 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Connection.php(566): Illuminate\Database\Connection->run('insert into "pe...', Array, Object(Closure))
+#4 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Connection.php(530): Illuminate\Database\Connection->statement('insert into "pe...', Array)
+#5 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Query\Processors\Processor.php(32): Illuminate\Database\Connection->insert('insert into "pe...', Array)
+#6 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Query\Builder.php(3897): Illuminate\Database\Query\Processors\Processor->processInsertGetId(Object(Illuminate\Database\Query\Builder), 'insert into "pe...', Array, 'id')
+#7 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Builder.php(2235): Illuminate\Database\Query\Builder->insertGetId(Array, 'id')
+#8 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1436): Illuminate\Database\Eloquent\Builder->__call('insertGetId', Array)
+#9 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1401): Illuminate\Database\Eloquent\Model->insertAndSetId(Object(Illuminate\Database\Eloquent\Builder), Array)
+#10 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1240): Illuminate\Database\Eloquent\Model->performInsert(Object(Illuminate\Database\Eloquent\Builder))
+#11 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Relations\HasOneOrMany.php(373): Illuminate\Database\Eloquent\Model->save()
+#12 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Support\helpers.php(390): Illuminate\Database\Eloquent\Relations\HasOneOrMany->Illuminate\Database\Eloquent\Relations\{closure}(Object(Laravel\Sanctum\PersonalAccessToken))
+#13 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Relations\HasOneOrMany.php(370): tap(Object(Laravel\Sanctum\PersonalAccessToken), Object(Closure))
+#14 C:\laragon\www\sipandik\vendor\laravel\sanctum\src\HasApiTokens.php(64): Illuminate\Database\Eloquent\Relations\HasOneOrMany->create(Array)
+#15 C:\laragon\www\sipandik\app\Http\Controllers\Api\AuthController.php(58): App\Models\User->createToken('auth_token')
+#16 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\ControllerDispatcher.php(46): App\Http\Controllers\Api\AuthController->login(Object(Illuminate\Http\Request))
+#17 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Route.php(265): Illuminate\Routing\ControllerDispatcher->dispatch(Object(Illuminate\Routing\Route), Object(App\Http\Controllers\Api\AuthController), 'login')
+#18 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Route.php(211): Illuminate\Routing\Route->runController()
+#19 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(822): Illuminate\Routing\Route->run()
+#20 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Routing\Router->Illuminate\Routing\{closure}(Object(Illuminate\Http\Request))
+#21 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Middleware\SubstituteBindings.php(50): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#22 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Routing\Middleware\SubstituteBindings->handle(Object(Illuminate\Http\Request), Object(Closure))
+#23 C:\laragon\www\sipandik\app\Http\Middleware\ForceJsonResponse.php(18): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#24 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): App\Http\Middleware\ForceJsonResponse->handle(Object(Illuminate\Http\Request), Object(Closure))
+#25 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#26 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(821): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#27 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(800): Illuminate\Routing\Router->runRouteWithinStack(Object(Illuminate\Routing\Route), Object(Illuminate\Http\Request))
+#28 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(764): Illuminate\Routing\Router->runRoute(Object(Illuminate\Http\Request), Object(Illuminate\Routing\Route))
+#29 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(753): Illuminate\Routing\Router->dispatchToRoute(Object(Illuminate\Http\Request))
+#30 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(200): Illuminate\Routing\Router->dispatch(Object(Illuminate\Http\Request))
+#31 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Foundation\Http\Kernel->Illuminate\Foundation\Http\{closure}(Object(Illuminate\Http\Request))
+#32 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#33 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull.php(31): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle(Object(Illuminate\Http\Request), Object(Closure))
+#34 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull->handle(Object(Illuminate\Http\Request), Object(Closure))
+#35 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#36 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TrimStrings.php(51): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle(Object(Illuminate\Http\Request), Object(Closure))
+#37 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\TrimStrings->handle(Object(Illuminate\Http\Request), Object(Closure))
+#38 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePostSize.php(27): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#39 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePostSize->handle(Object(Illuminate\Http\Request), Object(Closure))
+#40 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance.php(109): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#41 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance->handle(Object(Illuminate\Http\Request), Object(Closure))
+#42 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\HandleCors.php(61): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#43 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\HandleCors->handle(Object(Illuminate\Http\Request), Object(Closure))
+#44 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\TrustProxies.php(58): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#45 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\TrustProxies->handle(Object(Illuminate\Http\Request), Object(Closure))
+#46 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks.php(22): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#47 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks->handle(Object(Illuminate\Http\Request), Object(Closure))
+#48 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePathEncoding.php(26): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#49 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePathEncoding->handle(Object(Illuminate\Http\Request), Object(Closure))
+#50 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#51 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(175): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#52 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(144): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter(Object(Illuminate\Http\Request))
+#53 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(607): Illuminate\Foundation\Http\Kernel->handle(Object(Illuminate\Http\Request))
+#54 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(573): Illuminate\Foundation\Testing\TestCase->call('POST', '/api/login', Array, Array, Array, Array, '{"email":"test@...')
+#55 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(411): Illuminate\Foundation\Testing\TestCase->json('POST', '/api/login', Array, Array, 0)
+#56 C:\laragon\www\sipandik\tests\Feature\AuthTest.php(64): Illuminate\Foundation\Testing\TestCase->postJson('/api/login', Array)
+#57 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Factories\TestCaseMethodFactory.php(168): P\Tests\Feature\AuthTest->{closure}()
+#58 [internal function]: P\Tests\Feature\AuthTest->Pest\Factories\{closure}()
+#59 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Concerns\Testable.php(429): call_user_func_array(Object(Closure), Array)
+#60 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Support\ExceptionTrace.php(26): P\Tests\Feature\AuthTest->Pest\Concerns\{closure}()
+#61 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Concerns\Testable.php(429): Pest\Support\ExceptionTrace::ensure(Object(Closure))
+#62 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Concerns\Testable.php(331): P\Tests\Feature\AuthTest->__callClosure(Object(Closure), Array)
+#63 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Factories\TestCaseFactory.php(169) : eval()'d code(44): P\Tests\Feature\AuthTest->__runTest(Object(Closure))
+#64 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestCase.php(1326): P\Tests\Feature\AuthTest->__pest_evaluable_user_can_login_with_valid_credentials()
+#65 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestCase.php(519): PHPUnit\Framework\TestCase->runTest()
+#66 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestRunner\TestRunner.php(99): PHPUnit\Framework\TestCase->runBare()
+#67 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestCase.php(359): PHPUnit\Framework\TestRunner->run(Object(P\Tests\Feature\AuthTest))
+#68 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestCase->run()
+#69 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestSuite->run()
+#70 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestSuite->run()
+#71 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\TextUI\TestRunner.php(64): PHPUnit\Framework\TestSuite->run()
+#72 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\TextUI\Application.php(229): PHPUnit\TextUI\TestRunner->run(Object(PHPUnit\TextUI\Configuration\Configuration), Object(PHPUnit\Runner\ResultCache\DefaultResultCache), Object(PHPUnit\Framework\TestSuite))
+#73 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Kernel.php(103): PHPUnit\TextUI\Application->run(Array)
+#74 C:\laragon\www\sipandik\vendor\pestphp\pest\bin\pest(184): Pest\Kernel->handle(Array, Array)
+#75 C:\laragon\www\sipandik\vendor\pestphp\pest\bin\pest(192): {closure}()
+#76 {main}
+
+Next Illuminate\Database\QueryException: SQLSTATE[HY000]: General error: 1 no such table: personal_access_tokens (Connection: sqlite, Database: database/testing.sqlite, SQL: insert into "personal_access_tokens" ("name", "token", "abilities", "expires_at", "tokenable_id", "tokenable_type", "updated_at", "created_at") values (auth_token, da3dd0ff3c234eb8b76d664443c6214406cc8969a090777594a6d4a67dec30f6, ["*"], ?, 019badb4-7dfd-7342-bba9-52977ce072d0, App\Models\User, 2026-01-11 15:37:25, 2026-01-11 15:37:25)) in C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Connection.php:831
+Stack trace:
+#0 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Connection.php(787): Illuminate\Database\Connection->runQueryCallback('insert into "pe...', Array, Object(Closure))
+#1 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Connection.php(566): Illuminate\Database\Connection->run('insert into "pe...', Array, Object(Closure))
+#2 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Connection.php(530): Illuminate\Database\Connection->statement('insert into "pe...', Array)
+#3 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Query\Processors\Processor.php(32): Illuminate\Database\Connection->insert('insert into "pe...', Array)
+#4 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Query\Builder.php(3897): Illuminate\Database\Query\Processors\Processor->processInsertGetId(Object(Illuminate\Database\Query\Builder), 'insert into "pe...', Array, 'id')
+#5 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Builder.php(2235): Illuminate\Database\Query\Builder->insertGetId(Array, 'id')
+#6 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1436): Illuminate\Database\Eloquent\Builder->__call('insertGetId', Array)
+#7 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1401): Illuminate\Database\Eloquent\Model->insertAndSetId(Object(Illuminate\Database\Eloquent\Builder), Array)
+#8 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1240): Illuminate\Database\Eloquent\Model->performInsert(Object(Illuminate\Database\Eloquent\Builder))
+#9 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Relations\HasOneOrMany.php(373): Illuminate\Database\Eloquent\Model->save()
+#10 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Support\helpers.php(390): Illuminate\Database\Eloquent\Relations\HasOneOrMany->Illuminate\Database\Eloquent\Relations\{closure}(Object(Laravel\Sanctum\PersonalAccessToken))
+#11 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Relations\HasOneOrMany.php(370): tap(Object(Laravel\Sanctum\PersonalAccessToken), Object(Closure))
+#12 C:\laragon\www\sipandik\vendor\laravel\sanctum\src\HasApiTokens.php(64): Illuminate\Database\Eloquent\Relations\HasOneOrMany->create(Array)
+#13 C:\laragon\www\sipandik\app\Http\Controllers\Api\AuthController.php(58): App\Models\User->createToken('auth_token')
+#14 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\ControllerDispatcher.php(46): App\Http\Controllers\Api\AuthController->login(Object(Illuminate\Http\Request))
+#15 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Route.php(265): Illuminate\Routing\ControllerDispatcher->dispatch(Object(Illuminate\Routing\Route), Object(App\Http\Controllers\Api\AuthController), 'login')
+#16 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Route.php(211): Illuminate\Routing\Route->runController()
+#17 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(822): Illuminate\Routing\Route->run()
+#18 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Routing\Router->Illuminate\Routing\{closure}(Object(Illuminate\Http\Request))
+#19 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Middleware\SubstituteBindings.php(50): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#20 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Routing\Middleware\SubstituteBindings->handle(Object(Illuminate\Http\Request), Object(Closure))
+#21 C:\laragon\www\sipandik\app\Http\Middleware\ForceJsonResponse.php(18): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#22 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): App\Http\Middleware\ForceJsonResponse->handle(Object(Illuminate\Http\Request), Object(Closure))
+#23 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#24 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(821): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#25 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(800): Illuminate\Routing\Router->runRouteWithinStack(Object(Illuminate\Routing\Route), Object(Illuminate\Http\Request))
+#26 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(764): Illuminate\Routing\Router->runRoute(Object(Illuminate\Http\Request), Object(Illuminate\Routing\Route))
+#27 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Routing\Router.php(753): Illuminate\Routing\Router->dispatchToRoute(Object(Illuminate\Http\Request))
+#28 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(200): Illuminate\Routing\Router->dispatch(Object(Illuminate\Http\Request))
+#29 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Foundation\Http\Kernel->Illuminate\Foundation\Http\{closure}(Object(Illuminate\Http\Request))
+#30 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#31 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull.php(31): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle(Object(Illuminate\Http\Request), Object(Closure))
+#32 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull->handle(Object(Illuminate\Http\Request), Object(Closure))
+#33 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#34 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TrimStrings.php(51): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle(Object(Illuminate\Http\Request), Object(Closure))
+#35 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\TrimStrings->handle(Object(Illuminate\Http\Request), Object(Closure))
+#36 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePostSize.php(27): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#37 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePostSize->handle(Object(Illuminate\Http\Request), Object(Closure))
+#38 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance.php(109): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#39 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance->handle(Object(Illuminate\Http\Request), Object(Closure))
+#40 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\HandleCors.php(61): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#41 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\HandleCors->handle(Object(Illuminate\Http\Request), Object(Closure))
+#42 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\TrustProxies.php(58): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#43 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\TrustProxies->handle(Object(Illuminate\Http\Request), Object(Closure))
+#44 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks.php(22): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#45 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks->handle(Object(Illuminate\Http\Request), Object(Closure))
+#46 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePathEncoding.php(26): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#47 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePathEncoding->handle(Object(Illuminate\Http\Request), Object(Closure))
+#48 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline->Illuminate\Pipeline\{closure}(Object(Illuminate\Http\Request))
+#49 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(175): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#50 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(144): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter(Object(Illuminate\Http\Request))
+#51 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(607): Illuminate\Foundation\Http\Kernel->handle(Object(Illuminate\Http\Request))
+#52 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(573): Illuminate\Foundation\Testing\TestCase->call('POST', '/api/login', Array, Array, Array, Array, '{"email":"test@...')
+#53 C:\laragon\www\sipandik\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(411): Illuminate\Foundation\Testing\TestCase->json('POST', '/api/login', Array, Array, 0)
+#54 C:\laragon\www\sipandik\tests\Feature\AuthTest.php(64): Illuminate\Foundation\Testing\TestCase->postJson('/api/login', Array)
+#55 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Factories\TestCaseMethodFactory.php(168): P\Tests\Feature\AuthTest->{closure}()
+#56 [internal function]: P\Tests\Feature\AuthTest->Pest\Factories\{closure}()
+#57 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Concerns\Testable.php(429): call_user_func_array(Object(Closure), Array)
+#58 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Support\ExceptionTrace.php(26): P\Tests\Feature\AuthTest->Pest\Concerns\{closure}()
+#59 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Concerns\Testable.php(429): Pest\Support\ExceptionTrace::ensure(Object(Closure))
+#60 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Concerns\Testable.php(331): P\Tests\Feature\AuthTest->__callClosure(Object(Closure), Array)
+#61 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Factories\TestCaseFactory.php(169) : eval()'d code(44): P\Tests\Feature\AuthTest->__runTest(Object(Closure))
+#62 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestCase.php(1326): P\Tests\Feature\AuthTest->__pest_evaluable_user_can_login_with_valid_credentials()
+#63 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestCase.php(519): PHPUnit\Framework\TestCase->runTest()
+#64 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestRunner\TestRunner.php(99): PHPUnit\Framework\TestCase->runBare()
+#65 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestCase.php(359): PHPUnit\Framework\TestRunner->run(Object(P\Tests\Feature\AuthTest))
+#66 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestCase->run()
+#67 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestSuite->run()
+#68 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestSuite->run()
+#69 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\TextUI\TestRunner.php(64): PHPUnit\Framework\TestSuite->run()
+#70 C:\laragon\www\sipandik\vendor\phpunit\phpunit\src\TextUI\Application.php(229): PHPUnit\TextUI\TestRunner->run(Object(PHPUnit\TextUI\Configuration\Configuration), Object(PHPUnit\Runner\ResultCache\DefaultResultCache), Object(PHPUnit\Framework\TestSuite))
+#71 C:\laragon\www\sipandik\vendor\pestphp\pest\src\Kernel.php(103): PHPUnit\TextUI\Application->run(Array)
+#72 C:\laragon\www\sipandik\vendor\pestphp\pest\bin\pest(184): Pest\Kernel->handle(Array, Array)
+#73 C:\laragon\www\sipandik\vendor\pestphp\pest\bin\pest(192): {closure}()
+#74 {main}
+
+----------------------------------------------------------------------------------
+
+SQLSTATE[HY000]: General error: 1 no such table: personal_access_tokens (Connection: sqlite, Database: database/testing.sqlite, SQL: insert into "personal_access_tokens" ("name", "token", "abilities", "expires_at", "tokenable_id", "tokenable_type", "updated_at", "created_at") values (auth_token, da3dd0ff3c234eb8b76d664443c6214406cc8969a090777594a6d4a67dec30f6, ["*"], ?, 019badb4-7dfd-7342-bba9-52977ce072d0, App\Models\User, 2026-01-11 15:37:25, 2026-01-11 15:37:25))
+
+  at tests\Feature\AuthTest.php:69
+     65Γûò         'email' => 'test@example.com',
+     66Γûò         'password' => 'password123',
+     67Γûò     ]);
+     68Γûò 
+  Γ₧£  69Γûò     $response->assertOk()
+     70Γûò         ->assertJsonStructure(['message', 'user', 'token']);
+     71Γûò });
+     72Γûò 
+     73Γûò test('login fails with wrong password', function () {
+
+
+  Tests:    2 failed, 28 passed (61 assertions)
+  Duration: 2.10s
+
